@@ -59,7 +59,7 @@ nav a:hover, .subtle-link:hover, .site-footer a:hover { color: var(--accent); }
 .hero-foot a span { margin-left: 12px; }
 
 /* Selected projects */
-.work-section, .about-section, .coursework-section, .experience-section { padding-top: 80px; }
+.work-section, .about-section, .skills-section, .coursework-section, .experience-section { padding-top: 80px; }
 .section-heading { margin-bottom: 28px; }
 .section-heading h2 { margin-top: 12px; font-size: clamp(30px, 4vw, 42px); font-weight: 750; }
 .project-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
@@ -102,9 +102,11 @@ nav a:hover, .subtle-link:hover, .site-footer a:hover { color: var(--accent); }
 .education-card h3 { margin: 12px 0 16px; font-size: 26px; font-weight: 700; }
 .education-card > p:not(.eyebrow) { font-size: 14px; }
 .education-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 20px; margin-block: 22px; border-bottom: 1px solid var(--border); font-size: 12px; }
-.skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; border-top: 1px solid var(--border); margin-top: 40px; padding-top: 26px; }
-.skills-grid .eyebrow { margin-bottom: 12px; color: var(--text); }
-.skills-grid > div > p:last-child { font-size: 14px; line-height: 1.9; color: var(--muted); }
+.skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.skill-card { min-width: 0; padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
+.skill-card h3 { font-size: 18px; font-weight: 700; letter-spacing: -.02em; line-height: 1.4; }
+.skill-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 20px 0 0; list-style: none; }
+.skill-list li { max-width: 100%; padding: 5px 9px; background: var(--background); border: 1px solid var(--border); border-radius: 4px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .coursework-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--border); }
 .course-card { padding: 26px; border-left: 1px solid var(--border); min-width: 0; }
 .course-card:first-child { border-left: 0; padding-left: 0; }
@@ -217,7 +219,7 @@ code { background: var(--surface-raised); padding: 2px 5px; border-radius: 3px; 
   .intro { font-size: 16px; }
   .hero-foot { margin-top: 30px; }
   .hero-foot > span:nth-child(2) { display: none; }
-  .work-section, .about-section, .coursework-section, .experience-section { padding-top: 56px; }
+  .work-section, .about-section, .skills-section, .coursework-section, .experience-section { padding-top: 56px; }
   .section-heading h2 { font-size: 32px; }
   .project-info { padding: 24px; }
   .project-stage { padding: 16px; }
@@ -229,9 +231,7 @@ code { background: var(--surface-raised); padding: 2px 5px; border-radius: 3px; 
   .browser-bar span:first-child { font-size: 6px; letter-spacing: 1px; }
   .about-grid { grid-template-columns: 1fr; gap: 28px; }
   .body-large { font-size: 18px; }
-  .skills-grid { gap: 24px 18px; }
-  .skills-grid .eyebrow { font-size: 11px; }
-  .skills-grid > div > p:last-child { font-size: 13px; }
+  .skills-grid { grid-template-columns: 1fr; }
   .coursework-grid { grid-template-columns: 1fr; }
   .course-card, .course-card:first-child, .course-card:last-child { border-left: 0; border-top: 1px solid var(--border); padding: 24px 0; }
   .course-card:first-child { border-top: 0; }

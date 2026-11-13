@@ -8,7 +8,8 @@ A responsive, static portfolio built with HTML, CSS, and a small amount of JavaS
 - `tuteedex.html`: completed CS2103T case study, AB3 foundation credit, individual contributions, team credit, application screenshots, engineering decisions, and evidence links.
 - `comatch.html`: project case study, individual contributions, team credit, screenshot gallery, expandable engineering notes.
 - `ai-connect.html`: visual NUS IT project case study with project role, saved-draft status, light/dark openings, member benefits, example event cards, and a manual empty state.
-- `resume.html`: updated, printable résumé. Use **Print / Save as PDF** for a PDF copy.
+- `assets/Nay-Min-Thar-Resume.pdf`: the owner's supplied FlowCV résumé, copied unchanged. All résumé links open or download this PDF.
+- `resume.html`: forwards older bookmarks to the same current PDF, with open/download fallback links.
 
 ## Preview
 
@@ -20,7 +21,7 @@ Run `python serve.py`, then open http://127.0.0.1:4173. The preview binds only t
 - Edit colours, spacing, typography, and responsive layouts in `styles.css`.
 - The portfolio uses a dark-only charcoal and electric-blue theme. Shared background, surface, text, border, and accent colours are defined in `styles.css` under `:root`.
 - Homepage project cards use a 40/60 information/preview split on desktop and stack below 900px. Screenshots retain their original colours and fit inside the preview without cropping.
-- `resume.css` explicitly keeps the printable résumé light with green accents. When changing shared typography, check its print layout as well as the homepage and three case studies.
+- To update the résumé, replace `assets/Nay-Min-Thar-Resume.pdf` with the approved PDF and update its content-hash query suffix in all four portfolio pages and `resume.html`. This refreshes cached downloads without modifying the supplied document. `resume.css` is retained from the former printable HTML résumé; the current download does not depend on it.
 - Update the stylesheet, script, and favicon version suffixes together across the homepage and case studies when publishing a design update, so returning visitors fetch current assets.
 - Add screenshots under `assets/`. TuteeDex's unmodified application screenshots and full-size links are in `index.html` and `tuteedex.html`. `.desktop-preview` preserves the desktop screenshot's natural proportions. CoMatch's interactive gallery labels and sources are in `script.js`; AI-Connect's figures and captions are in `ai-connect.html` and its homepage cover is in `index.html`.
 - AI-Connect's opening screenshots share an equal-width comparison in the case-study header. `.opening-comparison` in `styles.css` gives both images the same aspect ratio without cropping; the existing gallery rule stacks them below 700px.
