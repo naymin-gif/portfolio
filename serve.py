@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parent
-PUBLIC = {"index.html", "comatch.html", "resume.html", "styles.css", "resume.css", "script.js"}
+PUBLIC = {"index.html", "comatch.html", "ai-connect.html", "resume.html", "styles.css", "resume.css", "script.js"}
 
 class PortfolioHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):

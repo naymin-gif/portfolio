@@ -4,8 +4,9 @@ A responsive, static portfolio built with HTML, CSS, and a small amount of JavaS
 
 ## Pages
 
-- `index.html`: introduction, featured CoMatch project, background, experience, contact.
+- `index.html`: introduction, CoMatch and AI-Connect projects, background, experience, contact.
 - `comatch.html`: project case study, individual contributions, team credit, screenshot gallery, expandable engineering notes.
+- `ai-connect.html`: visual NUS IT project case study with project role, saved-draft status, light/dark openings, member benefits, example event cards, and a manual empty state.
 - `resume.html`: updated, printable résumé. Use **Print / Save as PDF** for a PDF copy.
 
 ## Preview
@@ -16,8 +17,10 @@ Run `python serve.py`, then open http://127.0.0.1:4173. The preview binds only t
 
 - Update written content in the HTML pages. Keep résumé and portfolio dates in sync.
 - Edit colours, spacing, typography, and responsive layouts in `styles.css`.
-- Add screenshots under `assets/`; gallery labels and sources are in `script.js`.
-- Add future project articles under the selected-work section when ready.
+- Add screenshots under `assets/`. CoMatch's interactive gallery labels and sources are in `script.js`; AI-Connect's figures and captions are in `ai-connect.html` and its homepage cover is in `index.html`.
+- AI-Connect's opening screenshots share an equal-width comparison in the case-study header. `.opening-comparison` in `styles.css` gives both images the same aspect ratio without cropping; the existing gallery rule stacks them below 700px.
+- Add future project articles under the selected-work section when ready, and include each new page in `serve.py`'s `PUBLIC` set for local preview.
+- AI-Connect's role is a project contribution description, not a confirmed employment title. Keep its saved-draft status until launch is confirmed. Six user-provided screenshots are included at the portfolio owner's request. Do not include intranet URLs, editing links, or internal source files.
 - Google Fonts supplies Manrope and DM Sans, with local font fallbacks if unavailable.
 
 ## Live site
@@ -28,7 +31,7 @@ The current portfolio is published at https://naymin-gif.github.io/portfolio/ th
 
 Upload only these public files to a new portfolio repository or static host:
 
-- `index.html`, `comatch.html`, `resume.html`
+- `index.html`, `comatch.html`, `ai-connect.html`, `resume.html`
 - `styles.css`, `resume.css`, `script.js`
 - `assets/`
 
@@ -47,3 +50,4 @@ Content is based on the supplied résumé, the 45-page CoMatch project document,
 - The printable résumé omits the phone number and adds documented project technologies and completed contributions. The original PDF is unchanged.
 - The email is from the résumé. The personal GitHub profile uses the owner account from the CoMatch repository, and the LinkedIn profile was provided by the portfolio owner.
 - Reflection and introductory copy are drafted for owner review. No user counts, performance metrics, or unverified awards are claimed.
+- AI-Connect screenshots were provided by the owner on November 13, 2026 and copied unchanged to `assets/ai-connect-*.png`. Captions identify draft example events and the manual empty-state workflow. No NUS page was accessed or modified to obtain them.
