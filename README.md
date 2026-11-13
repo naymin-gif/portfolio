@@ -17,6 +17,10 @@ Run `python serve.py`, then open http://127.0.0.1:4173. The preview binds only t
 
 - Update written content in the HTML pages. Keep résumé and portfolio dates in sync.
 - Edit colours, spacing, typography, and responsive layouts in `styles.css`.
+- The portfolio uses a dark-only charcoal and electric-blue theme. Shared background, surface, text, border, and accent colours are defined in `styles.css` under `:root`.
+- Homepage project cards use a 40/60 information/preview split on desktop and stack below 900px. Screenshots retain their original colours and fit inside the preview without cropping.
+- `resume.css` explicitly keeps the printable résumé light with green accents. When changing shared typography, check its print layout as well as the three portfolio pages.
+- Update the stylesheet, script, and favicon version suffixes together across the homepage and case studies when publishing a design update, so returning visitors fetch current assets.
 - Add screenshots under `assets/`. CoMatch's interactive gallery labels and sources are in `script.js`; AI-Connect's figures and captions are in `ai-connect.html` and its homepage cover is in `index.html`.
 - AI-Connect's opening screenshots share an equal-width comparison in the case-study header. `.opening-comparison` in `styles.css` gives both images the same aspect ratio without cropping; the existing gallery rule stacks them below 700px.
 - Add future project articles under the selected-work section when ready, and include each new page in `serve.py`'s `PUBLIC` set for local preview.
@@ -41,7 +45,7 @@ Do not publish `tmp/`, which contains local reference extraction and QA files. I
 
 ## Content provenance and review notes
 
-Content is based on the supplied résumé, the 45-page CoMatch project document, and the user's date corrections. Screenshots were extracted from document pages 15, 21, and 28. The live deployment redirected to sign-in during review; authenticated workflows were not independently tested.
+Content is based on the supplied résumé, the 45-page CoMatch project document, and the user's date corrections. CoMatch screenshots were supplied by the owner on November 13, 2026 and copied unchanged to assets/comatch-*.png, replacing the earlier document extracts. The homepage gallery and case study show Spaces, Posts, Chat, and Profile. The live deployment redirected to sign-in during review; authenticated workflows were not independently tested.
 
 - Orbital: May–August 2026. CCAs: August 2025–May 2026.
 - Contributions follow the project log's **Nay** column, with explicit credit for the teammate's authentication, dashboard, and UI work.
