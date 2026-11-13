@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TuteeDex — Nay Min Thar</title>
+  <meta name="description" content="My contributions to TuteeDex, a completed five-member CS2103T brownfield project: student-profile editing, tags, multi-criteria sorting, regression testing, and team coordination. Built on SE-EDU AddressBook-Level3.">
+  <meta name="theme-color" content="#101216"><meta property="og:title" content="TuteeDex — Nay Min Thar"><meta property="og:description" content="Extending an existing Java/JavaFX application into a student-management tool for private tutors.">
+  <link rel="icon" href="assets/favicon.svg?v=20261113-tuteedex-v1" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261113-tuteedex-v1"><script src="script.js?v=20261113-tuteedex-v1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="wordmark" href="index.html" aria-label="Nay Min Thar home">nmt<span class="brand-dot">.</span></a><nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a class="nav-resume" href="assets/Nay-Min-Thar-Resume.pdf">Résumé ↗</a></nav></header>
+  <main id="main" tabindex="-1">
+    <section class="case-hero wrap" aria-labelledby="project-heading">
+      <a class="back-link" href="index.html#work">← Back to selected work</a>
+      <p class="eyebrow">CS2103T / Completed team project</p>
+      <h1 id="project-heading">TuteeDex<span class="accent">.</span></h1>
+      <p class="case-deck">Student administration, built around a tutor’s workflow.</p>
+      <p class="intro">A completed, five-member brownfield software-engineering project at NUS. Our team adapted <a class="subtle-link" href="https://github.com/se-edu/addressbook-level3" target="_blank" rel="noopener noreferrer">SE-EDU’s AddressBook-Level3 (AB3)</a> into a Java/JavaFX student-management desktop application for private tutors, extending its existing architecture and command-driven interface.</p>
+      <div class="case-links"><a class="button primary" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/releases/tag/v1.6" target="_blank" rel="noopener noreferrer">View v1.6 release ↗</a><a class="button" href="https://github.com/AY2627S1-CS2103T-F13-2/tp" target="_blank" rel="noopener noreferrer">View source ↗</a><a class="text-link" href="https://ay2627s1-cs2103t-f13-2.github.io/tp/UserGuide.html" target="_blank" rel="noopener noreferrer">User guide ↗</a></div>
+      <dl class="case-facts">
+        <div><dt>Timeline</dt><dd>September — November 2026<br>v1.6 released 3 November</dd></div>
+        <div><dt>My role</dt><dd>Software Developer &amp;<br>Scheduling and Tracking Coordinator</dd></div>
+        <div><dt>Team</dt><dd>Five NUS students<br>CS2103T Software Engineering</dd></div>
+        <div><dt>Stack</dt><dd>Java · JavaFX · JSON<br>JUnit 5 · Gradle · GitHub</dd></div>
+      </dl>
+      <figure class="case-cover"><a href="assets/tuteedex-overview.png" target="_blank" rel="noopener" aria-label="Open full-size TuteeDex student-list screenshot"><img src="assets/tuteedex-overview.png" width="960" height="680" alt="TuteeDex desktop application with six sample students, weekly subject schedules, TOTAL and PAID counts, and a command input"></a><figcaption>The team’s completed application: student profiles, weekly lessons, and fee tracking in a command-driven JavaFX interface. Sample data from the project documentation. <a class="subtle-link" href="assets/tuteedex-overview.png" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+    </section>
+    <div class="case-body wrap">
+      <section class="case-section">
+        <p class="eyebrow">The project</p><h2>Extend a working foundation.<br>Make it useful for tutors.</h2>
+        <p>TuteeDex brings student details, weekly subject lessons, notes, tags, and outstanding fees into one desktop application. Tutors can manage profiles, filter and group students, record payments, archive profiles, and exchange CSV files through typed commands.</p>
+        <p>This was brownfield development: AB3 supplied the starting application, component boundaries, command framework, and persistence foundation. Our five-person team adapted that codebase to a new domain and delivered TuteeDex through staged releases.</p>
+      </section>
+      <section class="case-section">
+        <p class="eyebrow">My contribution</p><h2>Reliable edits.<br>Useful ordering. Coordinated delivery.</h2>
+        <ol class="contribution-list">
+          <li><div><h3>Student-profile editing and validated tags</h3><p>Extended the existing Edit flow to support outstanding amounts, subject replacement, tag replacement and clearing, and note replacement and clearing. Omitted fields retain their values. Added validated, case-normalised optional tags to Add and JSON persistence, then implemented listing by any requested tag. <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/pull/94" target="_blank" rel="noopener noreferrer">Edit extensions #94 ↗</a> · <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/pull/87" target="_blank" rel="noopener noreferrer">Tags #87 ↗</a></p></div></li>
+          <li><div><h3>Multi-criteria sorting across views</h3><p>Implemented ordered ascending/descending criteria for names, outstanding amounts, start dates, and upcoming weekly lessons. Integrated sorting with the team’s subject-grouped view: headings stay alphabetical, while each group’s lessons follow the active criteria. In the ungrouped lesson view, each student appears once with a representative lesson. <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/pull/131" target="_blank" rel="noopener noreferrer">Sorting #131 ↗</a></p></div></li>
+          <li><div><h3>Command indexes and data preservation</h3><p>Kept display order separate from stored record order using a sorted view over filtered students. View, Edit, and Delete target the student at the printed index; subject groups share that student’s index. Sorting retains active filters, leaves stored profiles and CSV order intact, and avoids writing the student-data file. Regression tests cover these interactions.</p></div></li>
+          <li><div><h3>Regression testing, review, and documentation</h3><p>Added parser, model, command, storage, integration, and UI regression coverage for my changes, including invalid inputs, save/reload behaviour, lesson-time boundaries, and sorted indexes. Reviewed teammate changes and followed up on integration issues. Updated the User and Developer Guides, Logic UML diagrams, and the project landing page. <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/pull/143#pullrequestreview-5692132948" target="_blank" rel="noopener noreferrer">Example review ↗</a> · <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/pull/118" target="_blank" rel="noopener noreferrer">Logic UML #118 ↗</a></p></div></li>
+          <li><div><h3>Repository workflow, milestones, and dependencies</h3><p>Helped establish the team’s GitHub workflow, including the initial documentation setup PR. Created the v1.1–v1.6 milestones, opened and tracked feature issues, documented the shared Add/Edit integration contract, and coordinated sorting dependencies with the grouping and CSV work. Organised alpha-testing assignments, reproduction steps, and completion tracking. <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/issues/47" target="_blank" rel="noopener noreferrer">Shared contract #47 ↗</a> · <a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/issues/102" target="_blank" rel="noopener noreferrer">Alpha testing #102 ↗</a></p></div></li>
+        </ol>
+        <aside class="team-note"><strong>Shared foundation, shared product.</strong> AB3 is credited to SE-EDU. My teammates contributed the interface theme, weekly subject scheduling, the original subject-grouped view, payments, archiving, CSV workflows, and saved-view restoration. My work extended and integrated with those features; the screenshots show our combined application.</aside>
+      </section>
+      <section class="case-section">
+        <p class="eyebrow">Inside the application</p><h2>Change the view.<br>Keep the records consistent.</h2>
+        <p>For example, <code>sort o/desc n/asc</code> puts larger outstanding balances first and resolves ties by name. <code>sort slot/asc n/asc</code> orders upcoming lessons with name as the next criterion. The first criterion has the highest priority.</p>
+        <figure class="case-gallery"><a href="assets/tuteedex-sorted.png" target="_blank" rel="noopener" aria-label="Open full-size TuteeDex balance-sorted student-list screenshot"><img src="assets/tuteedex-sorted.png" width="986" height="603" loading="lazy" alt="TuteeDex after descending balance sorting, with Irfan Ibrahim at index 001, Alex Yeoh at 002, and Charlotte Oliveiro at 003"></a><figcaption>Captured after <code>sort o/desc</code>: Irfan, Alex, and Charlotte lead the list by outstanding balance. Commands use the newly displayed indexes; stored record order is preserved. <a class="subtle-link" href="assets/tuteedex-sorted.png" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+        <p>Subject grouping keeps a separate lesson row under each relevant heading. My sorting integration uses each lesson’s own schedule within those groups, while the printed index continues to refer to the whole student profile.</p>
+        <figure class="case-gallery"><a href="assets/tuteedex-subjects.png" target="_blank" rel="noopener" aria-label="Open full-size TuteeDex subject-grouped screenshot"><img src="assets/tuteedex-subjects.png" width="960" height="760" loading="lazy" alt="TuteeDex subject groups for English, Maths, and Science with lesson times and student indexes such as 002 and 005 under English"></a><figcaption>The team’s subject-grouped view, shown here in its default order. Student indexes refer to the underlying displayed student list, so they need not increase from top to bottom across groups. <a class="subtle-link" href="assets/tuteedex-subjects.png" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+      </section>
+      <section class="case-section">
+        <p class="eyebrow">Engineering decisions</p><h2>Make the interactions predictable.</h2>
+        <details class="case-detail" open><summary>Separate presentation from stored data</summary><p>A JavaFX <code>SortedList</code> sits over the existing filtered students. Sorting changes what the tutor sees without reordering the address book or CSV exports. Complete ties fall back to stored positions, and <code>sort reset</code> clears the criteria while keeping the active filter and presentation.</p></details>
+        <details class="case-detail"><summary>Use one time reference for lesson comparisons</summary><p>Upcoming weekly lessons are compared against one captured local time per command. This keeps comparisons consistent if execution crosses a lesson boundary. Rows refresh when relevant commands run, rather than moving on a timer while a tutor is typing an indexed command.</p></details>
+        <details class="case-detail"><summary>Validate changes and test feature interactions</summary><p>Invalid edits and sort criteria are rejected without changing profiles or the current view. Tests exercise omitted fields, explicit clearing, tag normalisation, persistence, grouped sorting, and printed indexes. I also fixed combined subject/tag filtering, inconsistent subject spacing, null-JSON loading errors, and formula-like subject/tag cells in CSV export.</p></details>
+      </section>
+      <section class="case-section">
+        <p class="eyebrow">Outcome and learning</p><h2>Delivered as a team.<br>Built on an existing system.</h2>
+        <p>We completed TuteeDex and released v1.6 on 3 November 2026. The work gave me practice tracing an unfamiliar codebase, extending existing layers, reviewing changes, and coordinating features that touched the same model and interface.</p>
+        <p>The most valuable lesson was to test the connections between features: an edit can change a sort position, grouping can repeat a student, and a printed index must still select the expected profile.</p>
+        <div class="case-links"><a class="text-link" href="https://ay2627s1-cs2103t-f13-2.github.io/tp/DeveloperGuide.html" target="_blank" rel="noopener noreferrer">Developer guide ↗</a><a class="subtle-link" href="https://ay2627s1-cs2103t-f13-2.github.io/tp/team/naymin-gif.html" target="_blank" rel="noopener noreferrer">Project contribution page ↗</a><a class="subtle-link" href="https://github.com/AY2627S1-CS2103T-F13-2/tp/milestones?state=closed" target="_blank" rel="noopener noreferrer">Release milestones ↗</a></div>
+        <ul class="tags" aria-label="Project tools"><li>Java</li><li>JavaFX</li><li>JUnit 5</li><li>Gradle</li><li>JaCoCo</li><li>GitHub</li><li>UML</li><li>MarkBind</li></ul>
+      </section>
+      <div class="next-step"><h2>Next project: CoMatch</h2><a class="text-link" href="comatch.html">Explore the case study ↗</a></div>
+    </div>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark" href="index.html" aria-label="Nay Min Thar home">nmt<span class="brand-dot">.</span></a><span>© <span data-year>2026</span> Nay Min Thar</span><div><a href="index.html#work">← All work</a><a href="assets/Nay-Min-Thar-Resume.pdf">Résumé ↗</a></div></footer>
+</body>
+</html>

@@ -88,6 +88,7 @@ nav a:hover, .subtle-link:hover, .site-footer a:hover { color: var(--accent); }
 .browser-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px; padding: 5px 12px; background: var(--surface-raised); color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--border); }
 .browser-bar span:first-child { font-size: 7px; letter-spacing: 3px; }
 .browser-frame img { width: 100%; aspect-ratio: 1.96; object-fit: contain; background: var(--surface); }
+.desktop-preview img { aspect-ratio: auto; }
 .screen-caption { min-height: 42px; margin-top: 14px; color: var(--muted); font-size: 12px; line-height: 1.6; }
 
 /* Background, skills and coursework */
