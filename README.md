@@ -7,7 +7,7 @@ A responsive, static portfolio built with HTML, CSS, and a small amount of JavaS
 - `index.html`: introduction, selected projects in order (TuteeDex, CoMatch, AI-Connect), background, experience, contact.
 - `tuteedex.html`: completed CS2103T case study, AB3 foundation credit, individual contributions, team credit, application screenshots, engineering decisions, and evidence links.
 - `comatch.html`: project case study, individual contributions, team credit, screenshot gallery, expandable engineering notes.
-- `ai-connect.html`: visual NUS IT project case study with project role, saved-draft status, light/dark openings, member benefits, example event cards, and a manual empty state.
+- `ai-connect.html`: released NUS IT project case study with a live website link, project role, earlier light/dark design iterations, member benefits, example event cards, and a manual empty state.
 - `assets/Nay-Min-Thar-Resume.pdf`: the owner's supplied FlowCV résumé, copied unchanged. All résumé links open or download this PDF.
 - `resume.html`: forwards older bookmarks to the same current PDF, with open/download fallback links.
 
@@ -26,7 +26,7 @@ Run `python serve.py`, then open http://127.0.0.1:4173. The preview binds only t
 - Add screenshots under `assets/`. TuteeDex's unmodified application screenshots and full-size links are in `index.html` and `tuteedex.html`. `.desktop-preview` preserves the desktop screenshot's natural proportions. CoMatch's interactive gallery labels and sources are in `script.js`; AI-Connect's figures and captions are in `ai-connect.html` and its homepage cover is in `index.html`.
 - AI-Connect's opening screenshots share an equal-width comparison in the case-study header. `.opening-comparison` in `styles.css` gives both images the same aspect ratio without cropping; the existing gallery rule stacks them below 700px.
 - Add future project articles under the selected-work section when ready, and include each new page in `serve.py`'s `PUBLIC` set for local preview.
-- AI-Connect's role is a project contribution description, not a confirmed employment title. Keep its saved-draft status until launch is confirmed. Six user-provided screenshots are included at the portfolio owner's request. Do not include intranet URLs, editing links, or internal source files.
+- AI-Connect's role is a project contribution description, not a confirmed employment title. The owner confirmed release on December 8, 2026 and authorized the live link https://nusitintranet.nus.edu.sg/gen-ai/ai-connect/ on the homepage and case study. Six user-provided screenshots show earlier design iterations. Do not include editing links or internal source files. Do not infer a launch date from the confirmation date.
 - Google Fonts supplies Manrope and DM Sans, with local font fallbacks if unavailable.
 
 ## Live site
